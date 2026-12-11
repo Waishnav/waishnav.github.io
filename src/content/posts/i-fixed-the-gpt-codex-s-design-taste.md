@@ -123,4 +123,4 @@ I think i'm bit crazy doing this experiment, and i regreted doing it so in it's 
 
 ![](https://github.com/Waishnav/self-improvement-frontend-design-skill-loop-for-codex/raw/main/experiments/version-23/screenshots/5/laptop.png)
 
-​
+---
