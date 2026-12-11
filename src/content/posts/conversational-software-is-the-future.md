@@ -24,7 +24,7 @@ it showed us future where agents will be talking to another agents to get shit d
 
 it showed the future where humans will not be needed much in knowledge/digital work
 
-## CLI —> UI —> CLI —> UI
+## CLI —> UI —> Agent CLI  —> Agent UI
 
 Back in older days when personal computer were not introduced in the market, interface for interacting with these black box machines were showing raw data through cli or some sort of logs
 
